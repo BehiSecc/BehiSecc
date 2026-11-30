@@ -26,6 +26,7 @@ I build open-source tools and resources where AI agents meet web security.
 - 🧩 **[HuntProxy-Plugins](https://github.com/BehiSecc/HuntProxy-Plugins)** - plugins for HuntProxy
 - ⚡ **[fgau](https://github.com/BehiSecc/fgau)** - a fast version of gau
 - 📜 **[jshound](https://github.com/BehiSecc/jshound)** - explain what any JavaScript file does and extract its endpoints, RPC methods, and secrets
+- 🌐 **[vhound](https://github.com/BehiSecc/vhound)** - find virtual hosts, even on catch-all and wildcard servers
 
 ## Find Me
 
